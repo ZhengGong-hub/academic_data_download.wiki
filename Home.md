@@ -2,8 +2,8 @@ Welcome to the academic_data_download wiki!
 
 Tasks Distribution. for calc factors
 
-* 1.	Gross Profits-to-Assets — Novy-Marx (2013)
-* 	2.	Return on Assets — Fama and French (2006); Chen et al. (2014)
+* Gross Profits-to-Assets — Novy-Marx (2013) (done-gz)
+* Return on Assets — Fama and French (2006); Chen et al. (2014) ak
 * 	3.	Book-to-Market Equity — Rosenberg et al. (1985)
 * 	4.	Debt-to-Market — Bhandari (1988)
 * 	5.	Earnings-to-Price — Basu (1983)
