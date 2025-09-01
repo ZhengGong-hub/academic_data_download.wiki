@@ -36,3 +36,60 @@ Tasks Distribution. for calc factors
 * Number of Institutional Owners — 13F institutional investors tbd
 * Ownership Concentration — Herfindahl–Hirschman Index (HHI) tbd
 * Total Institutional Ownership — % shares outstanding owned by 13F institutions tbd
+
+**Industry Variables**
+* Competition Measure from 10-K — Li et al. (2013)
+* Fluidity — Product market fluidity, Hoberg et al. (2014)
+* Industry Dummies — Dummy variables for Fama–French 12 industries
+* Industry Size — Industry size within past 3, 6, 9, 12, 24, 36 months
+* Industry Earning — Industry earning within past 3, 6, 9, 12, 24, 36 months
+
+**Macro Variables**
+* IP (Industrial Production Index)
+* CPI (Consumer Price Index)
+* Oil Price (Crude Oil Price)
+* Tbill3 (3-month Treasury Bill)
+* TBond10 (10-Year Treasury Constant Maturity Rate)
+* Credit Spread (Baa–AAA yield spread)
+* Dividend Yield — Fama and French (1989)
+* Stock Market Illiquidity — Chen et al. (2018)
+* New Orders — Jones and Tuzel (2013)
+* Technical Indicators — Neely et al. (2014)
+* Average Correlation — Average correlation of largest stocks in S&P500 index
+* Filing and SEC Variables — Pollet and Wilson (2010)
+
+**Filing and SEC Variables**
+* Neg 10KQ — % negative words from 10K/10Q
+* NegPos 10KQ — % negative minus positive words from 10K/10Q
+* Neg 8K — % negative words from 8K
+* NegPos 8K — % negative minus positive words from 8K
+* Neg Other — % negative words from other reports
+* NegPos Other — % negative minus positive words from other reports
+* ML-based Sentiment — ML-based negative tones minus ML-based positive tones, scaled by length (Cao et al. 2021b)
+* ML-based Neg Sentiment — ML-based negative tones, scaled by length of filings
+* File Size — Size of filings
+* GF Index — Gunning Fog Readability Index
+* Itemized 8K — Avg. % of negative minus positive words in items 1–5, 7, 8, 12 over past 3 months
+
+**Ravenpack Variables**
+* ESS — Event Sentiment Score (Firm, US, World)
+* AES — Aggregate Event Sentiment (Firm, US, World)
+* AEV — Aggregate Event Volume (Firm, US, World)
+* CSS — Composite Sentiment Score (Firm)
+* PEQ — Global Equities Sentiment Score (Firm)
+* BEE — Earnings Evaluations Sentiment Score (Firm)
+* BMQ — Editorials & Commentary Sentiment Score (Firm)
+* BAM — Venture Company M&A Sentiment Score (Firm)
+* BCA — Corporate Actions Sentiment Score (Firm)
+* BER — Earnings Releases Sentiment Score (Firm)
+
+**Patent Variables**
+* Xi_real — Value of innovation deflated to 1982 (million) dollars, Kogan et al. (2017)
+
+**Twitter Variables**
+* Sentiment and Uncertainty — Derived from peer disclosure tweets (Cao et al., 2021a)
+* Sentiment GI — Harvard General Inquirer IV-4 dictionary
+* Sentiment HE — Henry (2008) financial dictionary
+* Sentiment LM — Loughran & McDonald (2011) dictionary
+* Sentiment QDAP — Hu & Bin (2004) QDAP dictionary
+* Ratio Uncertainty LM — Loughran & McDonald (2011) uncertainty words ratio
