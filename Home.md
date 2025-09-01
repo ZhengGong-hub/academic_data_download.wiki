@@ -2,6 +2,7 @@ Welcome to the academic_data_download wiki!
 
 Tasks Distribution. for calc factors
 
+**Firm Characteristics**
 * Gross Profits-to-Assets — Novy-Marx (2013) (done-gz)
 * Return on Assets — Fama and French (2006); Chen et al. (2014) ak
 * Book-to-Market Equity — Rosenberg et al. (1985) (gz)
