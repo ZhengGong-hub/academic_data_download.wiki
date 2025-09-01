@@ -45,13 +45,13 @@ Tasks Distribution. for calc factors
 * Industry Earning — Industry earning within past 3, 6, 9, 12, 24, 36 months
 
 **Macro Variables**
-* IP (Industrial Production Index)
-* CPI (Consumer Price Index)
-* Oil Price (Crude Oil Price)
-* Tbill3 (3-month Treasury Bill)
-* TBond10 (10-Year Treasury Constant Maturity Rate)
-* Credit Spread (Baa–AAA yield spread)
-* Dividend Yield — Fama and French (1989)
+* IP (Industrial Production Index) (ak)
+* CPI (Consumer Price Index) (ak)
+* Oil Price (Crude Oil Price) (ak)
+* Tbill3 (3-month Treasury Bill) (ak)
+* TBond10 (10-Year Treasury Constant Maturity Rate) (ak)
+* Credit Spread (Baa–AAA yield spread) (ak)
+* Dividend Yield — Fama and French (1989) (ak)
 * Stock Market Illiquidity — Chen et al. (2018)
 * New Orders — Jones and Tuzel (2013)
 * Technical Indicators — Neely et al. (2014)
