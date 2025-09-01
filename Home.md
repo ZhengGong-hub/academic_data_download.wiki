@@ -28,9 +28,9 @@ Tasks Distribution. for calc factors
 * Advertising Expense-to-Market — Chan et al. (2001) (gz)
 * R&D-to-Market — Chan et al. (2001) (gz)
 * Operating Leverage — Novy-Marx (2011) (gz)
-* Financial Constraints (KZ Index) — Kaplan & Zingales (1997); Lamont et al. (2001) tbd
-* Asset Liquidity (book-scaled) — Ortiz-Molina and Phillips (2014) tbd
-* Asset Liquidity (market-scaled) — Ortiz-Molina and Phillips (2014) tbd
+* Financial Constraints (KZ Index) — Kaplan & Zingales (1997); Lamont et al. (2001) (ak)
+* Asset Liquidity (book-scaled) — Ortiz-Molina and Phillips (2014) (ak)
+* Asset Liquidity (market-scaled) — Ortiz-Molina and Phillips (2014)(ak)
 * I/B/E/S Actual Earnings (lagged 4 quarters, scaled by adjusted price) — I/B/E/S tbd
 * Number of Institutional Owners — 13F institutional investors tbd
 * Ownership Concentration — Herfindahl–Hirschman Index (HHI) tbd
