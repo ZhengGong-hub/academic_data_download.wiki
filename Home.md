@@ -8,7 +8,7 @@ Tasks Distribution. for calc factors
 * Book-to-Market Equity — Rosenberg et al. (1985) (done-gz)
 * Debt-to-Market — Bhandari (1988) (done-gz)
 * Earnings-to-Price — Basu (1983) (done-gz)
-* Cash Flow-to-Price — Lakonishok et al. (1994) (gz)
+* Cash Flow-to-Price — Lakonishok et al. (1994) (done-gz)
 * Payout Yield — Boudoukh et al. (2007) (gz)
 * Five-year Sales Growth Rank — Lakonishok et al. (1994) (ak)
 * Enterprise Multiple — Loughran and Wellman (2011) (gz)
