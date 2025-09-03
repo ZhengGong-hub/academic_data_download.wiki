@@ -5,9 +5,9 @@ Tasks Distribution. for calc factors
 **Firm Characteristics**
 * Gross Profits-to-Assets — Novy-Marx (2013) (done-gz)
 * Return on Assets — Fama and French (2006); Chen et al. (2014) ak
-* Book-to-Market Equity — Rosenberg et al. (1985) (gz)
-* Debt-to-Market — Bhandari (1988) (gz)
-* Earnings-to-Price — Basu (1983) (gz)
+* Book-to-Market Equity — Rosenberg et al. (1985) (done-gz)
+* Debt-to-Market — Bhandari (1988) (done-gz)
+* Earnings-to-Price — Basu (1983) (done-gz)
 * Cash Flow-to-Price — Lakonishok et al. (1994) (gz)
 * Payout Yield — Boudoukh et al. (2007) (gz)
 * Five-year Sales Growth Rank — Lakonishok et al. (1994) (ak)
